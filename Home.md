@@ -1,1 +1,1 @@
-### ### ### ### ### Angular notes
+### Angular notes
