@@ -23,6 +23,6 @@ which is easier to remember than
 
 `$ git push origin :<branch_name>`
 
-### How to reset you local copy to remote branch?<br/>
-`git fetch origin<br/>`
+### How to reset you local copy to remote branch?<br />
+`git fetch origin`<br />
 `git reset --hard origin/master`
