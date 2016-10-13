@@ -26,3 +26,19 @@ which is easier to remember than
 ### How to reset you local copy to remote branch?<br />
 `git fetch origin`<br />
 `git reset --hard origin/master`
+
+If you want to save your current branch's state before doing this (just in case), you can do: <br />
+`git commit -a -m "Saving my work, just in case"`<br />
+`git branch my-saved-work`
+
+### How to remove local (untracked) files from the current Git branch?
+
+Step 1 is to show what will be deleted by using the -n option:
+
+`git clean -f -n`<br />
+Clean Step - beware: this will delete files:<br />
+
+`git clean -f`<br />
+* To remove directories, run git clean -f -d or git clean -fd
+* To remove ignored files, run git clean -f -X or git clean -fX
+* To remove ignored and non-ignored files, run git clean -f -x or git clean -fx
