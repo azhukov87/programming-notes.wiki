@@ -26,3 +26,5 @@ function read_file(file, delete_after) {
 ###Bind vs Call vs Apply
 
 ### Memory management. Call stack, heap, webApi, event loop, task/callback queue
+
+### Memory leaks
