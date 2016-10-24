@@ -22,3 +22,5 @@ function read_file(file, delete_after) {
 > [Answer](http://stackoverflow.com/questions/894860/set-a-default-parameter-value-for-a-javascript-function)
 
 ### Scope vs Context
+
+###Bind vs Call vs Apply
