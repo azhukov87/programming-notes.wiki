@@ -24,3 +24,5 @@ function read_file(file, delete_after) {
 ### Scope vs Context
 
 ###Bind vs Call vs Apply
+
+### Memory management. Call stack, heap, webApi, event loop, task/callback queue
