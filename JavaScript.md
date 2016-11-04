@@ -21,10 +21,16 @@ function read_file(file, delete_after) {
 
 > [Answer](http://stackoverflow.com/questions/894860/set-a-default-parameter-value-for-a-javascript-function)
 
-### Scope vs Context
+###About memory in JavaScript. Messages(Event) queue(s), event loop, stack heap;
+###MemoryLeaks
 
-###Bind vs Call vs Apply
+[https://developer.mozilla.org/en/docs/Web/JavaScript/EventLoop](https://developer.mozilla.org/en/docs/Web/JavaScript/EventLoop)
 
-### Memory management. Call stack, heap, webApi, event loop, task/callback queue
+[http://javascript.info/tutorial/memory-leaks](http://javascript.info/tutorial/memory-leaks)
 
-### Memory leaks
+[https://danmartensen.svbtle.com/events-concurrency-and-javascript](https://danmartensen.svbtle.com/events-concurrency-and-javascript)
+
+### What is event bubbling and capturing?
+[http://stackoverflow.com/questions/4616694/what-is-event-bubbling-and-capturing](http://stackoverflow.com/questions/4616694/what-is-event-bubbling-and-capturing)
+
+[http://www.quirksmode.org/js/events_order.html](http://www.quirksmode.org/js/events_order.html)
