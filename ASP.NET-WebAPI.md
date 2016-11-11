@@ -15,3 +15,4 @@
 * What naming convention is?
 * How to avoid usage of the naming convention?
 * [NonAction] and [ActionName] attributes
+[https://www.asp.net/web-api/overview/web-api-routing-and-actions/routing-in-aspnet-web-api](https://www.asp.net/web-api/overview/web-api-routing-and-actions/routing-in-aspnet-web-api)
