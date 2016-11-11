@@ -20,3 +20,5 @@
 ### Exception Handling in ASP.NET Web API. How to implement?
 [https://www.asp.net/web-api/overview/error-handling/exception-handling](https://www.asp.net/web-api/overview/error-handling/exception-handling)
 
+### How to Return content with IHttpActionResult for non-OK response
+[http://stackoverflow.com/questions/28588652/return-content-with-ihttpactionresult-for-non-ok-response](http://stackoverflow.com/questions/28588652/return-content-with-ihttpactionresult-for-non-ok-response)
