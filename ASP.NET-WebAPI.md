@@ -16,3 +16,7 @@
 * [NonAction] and [ActionName] attributes
 
 [https://www.asp.net/web-api/overview/web-api-routing-and-actions/routing-in-aspnet-web-api](https://www.asp.net/web-api/overview/web-api-routing-and-actions/routing-in-aspnet-web-api)
+
+### Exception Handling in ASP.NET Web API. How to implement?
+[https://www.asp.net/web-api/overview/error-handling/exception-handling](https://www.asp.net/web-api/overview/error-handling/exception-handling)
+
