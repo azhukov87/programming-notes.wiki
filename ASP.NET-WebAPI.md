@@ -3,3 +3,6 @@
 
 ### What is the difference between HttpResponseMessage and HttpResponseException?
 [http://stackoverflow.com/questions/10660721/what-is-the-difference-between-httpresponsemessage-and-httpresponseexception](http://stackoverflow.com/questions/10660721/what-is-the-difference-between-httpresponsemessage-and-httpresponseexception)
+
+### What results can be returned by WebApi2 action?
+[https://www.asp.net/web-api/overview/getting-started-with-aspnet-web-api/action-results](https://www.asp.net/web-api/overview/getting-started-with-aspnet-web-api/action-results)
