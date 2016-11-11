@@ -8,13 +8,11 @@
 [https://www.asp.net/web-api/overview/getting-started-with-aspnet-web-api/action-results](https://www.asp.net/web-api/overview/getting-started-with-aspnet-web-api/action-results)
 
 ### What is Content Negotiation in WebApi
-
-
 [https://www.asp.net/web-api/overview/formats-and-model-binding/content-negotiation](https://www.asp.net/web-api/overview/formats-and-model-binding/content-negotiation)
-
 
 ###Routing in ASP.NET Web API:
 * What naming convention is?
 * How to avoid usage of the naming convention?
 * [NonAction] and [ActionName] attributes
+
 [https://www.asp.net/web-api/overview/web-api-routing-and-actions/routing-in-aspnet-web-api](https://www.asp.net/web-api/overview/web-api-routing-and-actions/routing-in-aspnet-web-api)
