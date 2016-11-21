@@ -44,4 +44,6 @@ Clean Step - beware: this will delete files:<br />
 * To remove ignored and non-ignored files, run git clean -f -x or git clean -fx
 
 ### How to undo merged branch
-[Removing/undoing a merge on Sourcetree](http://stackoverflow.com/questions/22537097/removing-undoing-a-merge-on-sourcetree)
+`$ git revert -m 1 [sha_of_C9]`
+
+[https://git-scm.com/blog/2010/03/02/undoing-merges.html](https://git-scm.com/blog/2010/03/02/undoing-merges.html)
