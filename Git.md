@@ -42,3 +42,6 @@ Clean Step - beware: this will delete files:<br />
 * To remove directories, run git clean -f -d or git clean -fd
 * To remove ignored files, run git clean -f -X or git clean -fX
 * To remove ignored and non-ignored files, run git clean -f -x or git clean -fx
+
+### How to undo merged branch
+[Removing/undoing a merge on Sourcetree](http://stackoverflow.com/questions/22537097/removing-undoing-a-merge-on-sourcetree)
