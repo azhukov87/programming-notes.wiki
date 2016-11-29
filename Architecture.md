@@ -2,3 +2,8 @@
 
 ### What does MassTransit add to RabbitMQ?
 [http://stackoverflow.com/questions/12296787/what-does-masstransit-add-to-rabbitmq](http://stackoverflow.com/questions/12296787/what-does-masstransit-add-to-rabbitmq)
+
+### What does "Saga" means?
+[http://www.cs.cornell.edu/andru/cs711/2002fa/reading/sagas.pdf](http://www.cs.cornell.edu/andru/cs711/2002fa/reading/sagas.pdf)
+
+[http://kellabyte.com/2012/05/30/clarifying-the-saga-pattern/](http://kellabyte.com/2012/05/30/clarifying-the-saga-pattern/)
