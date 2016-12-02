@@ -3,4 +3,14 @@
 ng-pattern<br \>
 form.$valid<br \>
 
+### What types of providers does Angular have?
+
+ What difference between factory and services?
+
+how to make constants
+
+[https://docs.angularjs.org/guide/providers](https://docs.angularjs.org/guide/providers)
+
+
+
 
