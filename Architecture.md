@@ -9,3 +9,5 @@
 [http://www.cs.cornell.edu/andru/cs711/2002fa/reading/sagas.pdf](http://www.cs.cornell.edu/andru/cs711/2002fa/reading/sagas.pdf)
 
 [http://kellabyte.com/2012/05/30/clarifying-the-saga-pattern/](http://kellabyte.com/2012/05/30/clarifying-the-saga-pattern/)
+
+### what CRQS and Event Sourcing stands for?
