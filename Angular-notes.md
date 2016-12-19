@@ -11,7 +11,7 @@ how to make constants
 
 [https://docs.angularjs.org/guide/providers](https://docs.angularjs.org/guide/providers)
 
-### How data bindings is done? What key functions are used? Difference between $apply() and $digest()?<br \>
+### How data bindings is done? What key functions are used? Difference between $apply() and $digest, $watch?<br \>
 https://www.sitepoint.com/understanding-angulars-apply-digest/
 
 
