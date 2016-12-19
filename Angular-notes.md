@@ -14,5 +14,5 @@ how to make constants
 ### How data bindings is done? What key functions are used? Difference between $apply() and $digest, $watch?<br \>
 https://www.sitepoint.com/understanding-angulars-apply-digest/
 
-
+###setTimeout() vs $timeout?
 
