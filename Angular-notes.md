@@ -17,3 +17,5 @@ https://www.sitepoint.com/understanding-angulars-apply-digest/
 ###setTimeout() vs $timeout?
 https://www.sitepoint.com/understanding-angulars-apply-digest/
 
+###How Many Times Does the $digest Loop Run?
+https://www.sitepoint.com/understanding-angulars-apply-digest/
