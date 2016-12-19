@@ -15,4 +15,5 @@ how to make constants
 https://www.sitepoint.com/understanding-angulars-apply-digest/
 
 ###setTimeout() vs $timeout?
+https://www.sitepoint.com/understanding-angulars-apply-digest/
 
