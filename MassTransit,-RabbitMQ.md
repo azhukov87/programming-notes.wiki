@@ -14,5 +14,10 @@ It uses AMQP 2.0. Other are supported only with plugins.
 ![](https://github.com/azhukov87/programming-notes/blob/master/RebbitMQ%20Terms.png)
 
 ### What kind types of Exchange we have?
-
+* Direct:
+  *  With usage of "routing key" to determine specific queue.
+* Topic
+  * Routing key = several works + wildcards(like */#)
+* Fanout
+  The message just send to all bound queue. No routing key
 
