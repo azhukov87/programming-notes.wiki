@@ -18,6 +18,6 @@ It uses AMQP 2.0. Other are supported only with plugins.
   *  With usage of "routing key" to determine specific queue.
 * Topic
   * Routing key = several works + wildcards(like */#)
-* Fanout
-  The message just send to all bound queue. No routing key
+* Fanout<br\>
+  The message is just sent to all bound queue. No routing key
 
