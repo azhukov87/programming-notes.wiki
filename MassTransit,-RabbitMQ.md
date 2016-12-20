@@ -10,6 +10,9 @@
 RabbitMQ is message broker.<br\>
 It uses AMQP 2.0. Other are supported only with plugins.
 
+### What are main terms of RabbitMQ?
+![](https://github.com/azhukov87/programming-notes/blob/master/RebbitMQ%20Terms.png)
+
 ### What kind types of Exchange we have?
 
 
