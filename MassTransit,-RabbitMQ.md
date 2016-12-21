@@ -20,4 +20,5 @@ It uses AMQP 2.0. Other are supported only with plugins.
   * Routing key = several works + wildcards(like */#)
 * Fanout<br\>
   The message is just sent to all bound queue. No routing key
+* Headers
 
