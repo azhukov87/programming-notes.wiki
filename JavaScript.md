@@ -34,3 +34,17 @@ function read_file(file, delete_after) {
 [http://stackoverflow.com/questions/4616694/what-is-event-bubbling-and-capturing](http://stackoverflow.com/questions/4616694/what-is-event-bubbling-and-capturing)
 
 [http://www.quirksmode.org/js/events_order.html](http://www.quirksmode.org/js/events_order.html)
+
+### Difference between function Declaration and Expression.
+```javascript
+expression(); // expression is undefined because of hoisting
+myFunc(); //will run ok.
+
+var expression = function(){
+...
+}
+
+function myFunc(){
+...
+}
+```
