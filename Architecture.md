@@ -11,3 +11,7 @@
 [http://kellabyte.com/2012/05/30/clarifying-the-saga-pattern/](http://kellabyte.com/2012/05/30/clarifying-the-saga-pattern/)
 
 ### what CRQS and Event Sourcing stands for?
+
+### What types of  Enterprise Service Bus do you know?
+
+ MSMQ, RabbitMQ, TIBCO and ActiveMQ
