@@ -26,3 +26,4 @@ It uses AMQP 2.0. Other are supported only with plugins.
 
 [https://masstransit.readthedocs.io/en/latest/usage/messages.html](https://masstransit.readthedocs.io/en/latest/usage/messages.html)
 
+### MassTransit. What CorrelationId is?
