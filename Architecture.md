@@ -18,3 +18,4 @@
 
 ### What saga term means is distributed systems?
 Long running group of operations. Its aim is to coordinate message workflow. It is state machine for workflow (need to google more this...)
+![https://github.com/azhukov87/programming-notes/blob/master/sagas.png](https://github.com/azhukov87/programming-notes/blob/master/sagas.png)
