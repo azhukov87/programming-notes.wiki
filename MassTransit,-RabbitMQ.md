@@ -22,3 +22,7 @@ It uses AMQP 2.0. Other are supported only with plugins.
   The message is just sent to all bound queue. No routing key
 * Headers
 
+### MassTransit. Commands vs Events
+
+[https://masstransit.readthedocs.io/en/latest/usage/messages.html](https://masstransit.readthedocs.io/en/latest/usage/messages.html)
+
