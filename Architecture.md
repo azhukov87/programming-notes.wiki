@@ -15,3 +15,5 @@
 ### What types of  Enterprise Service Bus do you know?
 
  MSMQ, RabbitMQ, TIBCO and ActiveMQ, Azure Service Bus.
+
+### What saga term means is distributed systems?
