@@ -17,4 +17,4 @@
  MSMQ, RabbitMQ, TIBCO and ActiveMQ, Azure Service Bus.
 
 ### What saga term means is distributed systems?
-Long running group of operations. Its aim is to coordinate message workflow (need to google more this...)
+Long running group of operations. Its aim is to coordinate message workflow. It is state machine for workflow (need to google more this...)
