@@ -47,3 +47,6 @@ https://docs.angularjs.org/guide/di
 
 https://docs.angularjs.org/guide/module#module-loading-dependencies
 
+### Angular code/folder style?
+
+https://github.com/johnpapa/angular-styleguide/tree/master/a1
