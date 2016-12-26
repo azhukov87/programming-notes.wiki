@@ -19,3 +19,7 @@ https://www.sitepoint.com/understanding-angulars-apply-digest/
 
 ###How Many Times Does the $digest Loop Run?
 https://www.sitepoint.com/understanding-angulars-apply-digest/
+
+### Forms. What forms states are exist? What difference between $dirty, $pristine, $valid, $invalid, $error, $pending, $submitted?
+
+https://docs.angularjs.org/api/ng/type/form.FormController
