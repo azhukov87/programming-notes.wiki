@@ -23,3 +23,5 @@ https://www.sitepoint.com/understanding-angulars-apply-digest/
 ### Forms. What forms states are exist? What difference between $dirty, $pristine, $valid, $invalid, $error, $pending, $submitted?
 
 https://docs.angularjs.org/api/ng/type/form.FormController
+
+http://www.w3schools.com/angular/angular_validation.asp
