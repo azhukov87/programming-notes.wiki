@@ -25,3 +25,8 @@ https://www.sitepoint.com/understanding-angulars-apply-digest/
 https://docs.angularjs.org/api/ng/type/form.FormController
 
 http://www.w3schools.com/angular/angular_validation.asp
+
+
+### What's the difference between ng-model and ng-bind?
+
+http://stackoverflow.com/questions/12419619/whats-the-difference-between-ng-model-and-ng-bind
