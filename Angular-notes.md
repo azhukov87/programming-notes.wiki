@@ -38,3 +38,12 @@ http://jasonwatmore.com/post/2015/03/10/angularjs-user-registration-and-login-ex
 ### How dependency injection is implemented in Angular?
 
 https://docs.angularjs.org/guide/di
+
+### What types of components and module blocks are exist in Angular?
+
+https://docs.angularjs.org/guide/di
+
+(very first paragraph)
+
+https://docs.angularjs.org/guide/module#module-loading-dependencies
+
