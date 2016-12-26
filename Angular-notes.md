@@ -30,3 +30,7 @@ http://www.w3schools.com/angular/angular_validation.asp
 ### What's the difference between ng-model and ng-bind?
 
 http://stackoverflow.com/questions/12419619/whats-the-difference-between-ng-model-and-ng-bind
+
+### How you would implement login service, page?
+
+http://jasonwatmore.com/post/2015/03/10/angularjs-user-registration-and-login-example-tutorial#projectstructure
