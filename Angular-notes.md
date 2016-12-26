@@ -34,3 +34,7 @@ http://stackoverflow.com/questions/12419619/whats-the-difference-between-ng-mode
 ### How you would implement login service, page?
 
 http://jasonwatmore.com/post/2015/03/10/angularjs-user-registration-and-login-example-tutorial#projectstructure
+
+### How dependency injection is implemented in Angular?
+
+https://docs.angularjs.org/guide/di
