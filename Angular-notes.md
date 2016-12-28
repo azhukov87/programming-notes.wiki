@@ -50,3 +50,8 @@ https://docs.angularjs.org/guide/module#module-loading-dependencies
 ### Angular code/folder style?
 
 https://github.com/johnpapa/angular-styleguide/tree/master/a1
+
+### What restrictions exist for directive scopes?
+* 1. "@"   (  Text binding / one-way binding )
+* 2. "="   ( Direct model binding / two-way binding )
+* 3. "&"   ( Behaviour binding / Method binding  )
