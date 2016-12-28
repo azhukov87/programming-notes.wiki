@@ -55,3 +55,7 @@ https://github.com/johnpapa/angular-styleguide/tree/master/a1
 * 1. "@"   (  Text binding / one-way binding )
 * 2. "="   ( Direct model binding / two-way binding )
 * 3. "&"   ( Behaviour binding / Method binding  )
+
+### Create directive "draggable"
+
+https://docs.angularjs.org/guide/compiler
