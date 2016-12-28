@@ -59,3 +59,7 @@ https://github.com/johnpapa/angular-styleguide/tree/master/a1
 ### Create directive "draggable"
 
 https://docs.angularjs.org/guide/compiler
+
+### How angular is initialized?
+
+https://docs.angularjs.org/guide/bootstrap
