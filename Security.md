@@ -4,6 +4,8 @@
 
 [https://dzone.com/articles/cookies-vs-tokens-the-definitive-guide](https://dzone.com/articles/cookies-vs-tokens-the-definitive-guide)
 
+[https://stormpath.com/blog/where-to-store-your-jwts-cookies-vs-html5-web-storage](https://stormpath.com/blog/where-to-store-your-jwts-cookies-vs-html5-web-storage)
+
 ### What type of attacks exist in web?
 
 Cross Site Scripting (XSS) and Cross-Site Request Forgery (XSRF or CSRF).
