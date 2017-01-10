@@ -12,3 +12,11 @@
 
 `SET QUOTED_IDENTIFIER ON` <br />
 `GO`
+
+### What are OLTP and OLAP and DWH. What is the difference between them?
+
+[http://stackoverflow.com/questions/21900185/what-are-oltp-and-olap-what-is-the-difference-between-them](http://stackoverflow.com/questions/21900185/what-are-oltp-and-olap-what-is-the-difference-between-them)<br\>
+[https://en.wikipedia.org/wiki/Online_transaction_processing](https://en.wikipedia.org/wiki/Online_transaction_processing)
+<br\>
+[https://en.wikipedia.org/wiki/Data_warehouse](https://en.wikipedia.org/wiki/Data_warehouse)
+
