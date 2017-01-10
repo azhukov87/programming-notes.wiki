@@ -20,3 +20,5 @@
 <br\>
 [https://en.wikipedia.org/wiki/Data_warehouse](https://en.wikipedia.org/wiki/Data_warehouse)
 
+### Data warehouses versus operational systems<br\>
+[https://en.wikipedia.org/wiki/Data_warehouse#Data_warehouses_versus_operational_systems](https://en.wikipedia.org/wiki/Data_warehouse#Data_warehouses_versus_operational_systems)
