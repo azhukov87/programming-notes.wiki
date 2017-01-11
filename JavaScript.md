@@ -48,3 +48,22 @@ function myFunc(){
 ...
 }
 ```
+
+### How to make private properties in object?<br\>
+```javascript
+function winClass (posX, posY, w, h) {
+  var x = posX || 0;
+  var y = posY || 0;
+  var width = w || 0;
+  var height = h || 0;
+
+  this.getX = function() {return(x);}
+  this.setX = function(newX) {x = newX;}
+}
+
+var win1 = new winClass (10, 10, 100, 100);
+alert(win1.getX());   // alerts 10
+```
+
+### How to create modules is JS?<br\)
+[http://www.adequatelygood.com/JavaScript-Module-Pattern-In-Depth.html](http://www.adequatelygood.com/JavaScript-Module-Pattern-In-Depth.html)
