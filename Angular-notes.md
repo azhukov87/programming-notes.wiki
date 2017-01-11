@@ -63,3 +63,5 @@ https://docs.angularjs.org/guide/compiler
 ### How angular is initialized?
 
 https://docs.angularjs.org/guide/bootstrap
+
+### $resource vs $http?
