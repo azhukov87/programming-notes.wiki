@@ -67,3 +67,6 @@ alert(win1.getX());   // alerts 10
 
 ### How to create modules is JS?<br\)
 [http://www.adequatelygood.com/JavaScript-Module-Pattern-In-Depth.html](http://www.adequatelygood.com/JavaScript-Module-Pattern-In-Depth.html)
+
+### What closures are? Give good examples:
+[http://stackoverflow.com/questions/111102/how-do-javascript-closures-work?rq=1](http://stackoverflow.com/questions/111102/how-do-javascript-closures-work?rq=1)
