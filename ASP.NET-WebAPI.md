@@ -22,3 +22,6 @@
 
 ### How to Return content with IHttpActionResult for non-OK response
 [http://stackoverflow.com/questions/28588652/return-content-with-ihttpactionresult-for-non-ok-response](http://stackoverflow.com/questions/28588652/return-content-with-ihttpactionresult-for-non-ok-response)
+
+### How to pass optional parameters in URL?
+[https://www.asp.net/web-api/overview/web-api-routing-and-actions/attribute-routing-in-web-api-2#optional](https://www.asp.net/web-api/overview/web-api-routing-and-actions/attribute-routing-in-web-api-2#optional)
